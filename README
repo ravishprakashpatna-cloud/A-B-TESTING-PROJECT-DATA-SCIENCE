@@ -1,0 +1,154 @@
+# 📊 A/B Testing Project using Python
+
+## 📌 Project Overview
+
+This project demonstrates how **A/B Testing** can be used to determine whether a new version of a product or website performs better than the current version.
+
+I simulated user click data for a **Control Group** and an **Experimental Group**, then performed statistical hypothesis testing using a **Two-Sample Z-Test** to determine whether the observed difference in click-through rates (CTR) was statistically significant.
+
+This is one of my first Data Science projects and helped me understand how data-driven decisions are made in real-world businesses.
+
+---
+
+## 🎯 Project Objectives
+
+- Simulate A/B testing data
+- Compare Control and Experimental groups
+- Calculate Click-Through Rate (CTR)
+- Perform Statistical Hypothesis Testing
+- Compute:
+  - Pooled Probability
+  - Pooled Variance
+  - Standard Error
+  - Z-Test Statistic
+  - P-value
+  - Confidence Interval
+- Visualize the Gaussian Distribution and Rejection Region
+- Draw business conclusions based on statistical evidence
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- SciPy
+- Matplotlib
+
+---
+
+## 📚 Concepts Covered
+
+- A/B Testing
+- Control Group vs Experimental Group
+- Click Through Rate (CTR)
+- Null Hypothesis (H₀)
+- Alternative Hypothesis (H₁)
+- Significance Level (α)
+- Pooled Probability
+- Pooled Variance
+- Standard Error
+- Two-Sample Z-Test
+- P-value
+- Confidence Interval
+- Gaussian Distribution
+- Rejection Region
+
+---
+
+## 📊 Workflow
+
+1. Generate simulated click data for Control and Experimental groups.
+2. Combine the data into a single DataFrame.
+3. Calculate total clicks for each group.
+4. Compute click probabilities.
+5. Calculate pooled probability and pooled variance.
+6. Compute the Standard Error.
+7. Perform the Two-Sample Z-Test.
+8. Calculate the p-value.
+9. Compute the 95% Confidence Interval.
+10. Visualize the hypothesis test using a Gaussian Distribution.
+
+---
+
+## 📈 Results
+
+- Control Group CTR ≈ **20%**
+- Experimental Group CTR ≈ **50%**
+- Very large Z-Test Statistic
+- Extremely small p-value
+- Test Statistic falls inside the Rejection Region
+
+---
+
+## ✅ Conclusion
+
+The Experimental Group achieved a significantly higher Click-Through Rate than the Control Group.
+
+Since the **p-value is much smaller than the significance level (0.05)**, the **Null Hypothesis (H₀)** is rejected.
+
+This indicates that the improvement observed in the Experimental Group is **statistically significant** and is very unlikely to have occurred due to random chance.
+
+The results suggest that the new version performs better than the original version and would be the preferred choice for deployment.
+
+---
+
+## 📷 Output
+
+The project generates:
+
+- Simulated A/B Testing Dataset
+- Click Probability Calculation
+- Standard Error
+- Z-Test Statistic
+- P-value
+- Confidence Interval
+- Gaussian Distribution Plot
+- Rejection Region Visualization
+
+---
+
+## 🚀 Future Improvements
+
+- Perform A/B testing using real-world datasets
+- Add Bayesian A/B Testing
+- Compare multiple statistical tests
+- Build an interactive dashboard using Streamlit
+- Deploy the project as a web application
+
+---
+
+## 📂 Project Structure
+
+```
+A-B-TESTING-PROJECT-DATA-SCIENCE/
+│
+├── AB_Testing.ipynb
+├── README.md
+├── requirements.txt
+└── images/
+    └── output_plot.png
+```
+
+---
+
+## 📖 Key Learning
+
+This project helped me understand how companies use statistics to make data-driven decisions instead of relying on assumptions. It strengthened my understanding of hypothesis testing, probability, and statistical inference while improving my Python programming skills.
+
+---
+
+## 👨‍💻 Author
+
+**Ravish Prakash**
+
+Aspiring Data Scientist | Python | SQL | Statistics | Machine Learning
+
+GitHub: https://github.com/ravishprakashpatna-cloud
+
+LinkedIn: *(Add your LinkedIn profile here)*
+
+---
+
+⭐ If you found this project helpful, consider giving it a star!
